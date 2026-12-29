@@ -1,0 +1,28 @@
+project_id = "ps5-auto-management"
+
+[functions.driver-vehicle-admin]
+verify_jwt = true
+
+[functions.permit-qr]
+verify_jwt = true
+
+[functions.ride-booking]
+verify_jwt = true
+
+[functions.ride-workflow]
+verify_jwt = true
+
+[functions.payments]
+verify_jwt = true
+
+[functions.citizen-services]
+verify_jwt = true
+
+[functions.document-access]
+verify_jwt = true
+
+[functions.razorpay-webhook]
+verify_jwt = false
+
+[functions.ride-worker]
+verify_jwt = false

@@ -1,0 +1,39 @@
+﻿# Local environment files: keep real credentials out of version control.
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!.env.sample
+!**/.env.example
+!**/.env.sample
+
+# Private keys and certificates.
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+
+# Dependencies, builds, caches and local logs.
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.gradle/
+coverage/
+*.log
+
+# Local editor and operating-system state.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
